@@ -1,0 +1,104 @@
+.messages {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.message-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border: 1px solid #000;
+  padding: 16px;
+  margin-bottom: 16px;
+
+  background: #fff;
+}
+
+.message-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.message-text {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.message-date {
+  font-size: 14px;
+  color: #333;
+}
+
+.message-action button {
+  padding: 6px 14px;
+  cursor: pointer;
+}
+
+.newMessageWrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* Page title */
+h1 {
+  text-align: center;
+  margin-top: 30px;
+}
+
+/* Form container (matches message-card look) */
+.newMessageForm {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 20px;
+
+  border: 1px solid #000;
+  background: #fff;
+
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Each row */
+.formRow {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Labels */
+.formRow label {
+  font-weight: bold;
+  margin-bottom: 6px;
+}
+
+/* Inputs & textarea */
+.formRow input,
+.formRow textarea {
+  padding: 8px 10px;
+  font-size: 16px;
+  border: 1px solid #000;
+  font-family: inherit;
+}
+
+/* Keep textarea tidy */
+.formRow textarea {
+  resize: vertical;
+}
+
+/* Submit button (same vibe as your other buttons) */
+.newMessageForm button {
+  align-self: center;
+  padding: 8px 18px;
+
+  border: 1px solid #000;
+  background: #eee;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* Small hover feedback */
+.newMessageForm button:hover {
+  background: #ddd;
+}

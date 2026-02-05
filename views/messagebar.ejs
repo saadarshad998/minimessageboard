@@ -1,0 +1,28 @@
+<!-- messagebar.ejs -->
+<nav>
+<nav class="messages">
+  <% for (let i = 0; i < messages.length; i++) { %>
+    <div class="message-card">
+      <div class="message-content">
+        <div class="message-text">
+          <strong><%= messages[i].user %></strong>:
+          "<%= messages[i].text %>"
+        </div>
+
+        <div class="message-date">
+          - <%= messages[i].added %>
+        </div>
+      </div>
+
+        <div class="message-action">
+        <a href="/message/<%= i %>">
+          <button>Open</button>
+        </a>
+      </div>
+    </div>
+
+
+  <% } %>
+</nav>
+
+</nav>
